@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="en" class="is-loading">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Muneeb — Full-Stack Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+ 
+<div id="preloader" aria-hidden="true">
+  <div class="preloader-inner">
+    <div class="preloader-logo"><span class="logo-dot"></span>Muneeb</div>
+    <div class="preloader-title">Loading <span class="accent">Muneeb's</span> Portfolio</div>
+    <div class="preloader-sub">full-stack developer · commerce &amp; business systems</div>
+    <div class="preloader-bar-wrap">
+      <div class="preloader-track"><div class="preloader-fill" id="preloaderFill"></div></div>
+      <div class="preloader-meta"><span>Preparing experience</span><span class="preloader-pct" id="preloaderPct">0%</span></div>
+    </div>
+  </div>
+</div>
+ 
+<div class="scroll-progress" id="scrollProgress"></div>
+<a href="#main" class="skip-link">Skip to content</a>
+ 
+<header class="nav">
+  <div class="nav-inner">
+    <a href="#top" class="logo"><span class="logo-dot"></span>Muneeb</a>
+    <nav class="links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#work">Work</a>
+      <a href="#services">Services</a>
+      <a href="#resume">Resume</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact" class="nav-cta">Let's talk</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+ 
+<main id="main">
+  <section class="hero" id="top">
+    <!-- Background banner photo: put "banner.jpg" next to this file to activate it.
+         Falls back to the navy/gold gradient below if the image is missing. -->
+    <div class="hero-bg" id="heroBg"></div>
+    <div class="hero-grain" aria-hidden="true"></div>
+ 
+    <div class="wrap hero-inner">
+ 
+      <div class="avatar-wrap reveal">
+        <div class="avatar-ring" aria-hidden="true"></div>
+        <div class="avatar">
+          <!-- Replace src below with your real photo, e.g. "profile.jpg" placed next to this file -->
+          <img src="profile.jpg" alt="Photo of Muneeb"
+               onerror="this.style.display='none'; this.parentElement.querySelector('.initials').style.display='flex';">
+          <span class="initials" style="display:none;">MN</span>
+        </div>
+        <div class="avatar-badge" title="Available for work">✓</div>
+      </div>
+ 
+      <div class="reveal">
+        <span class="eyebrow"><span class="pulse"></span>Available for new projects</span>
+        <span class="hero-name">Muneeb<span class="dot">.</span></span>
+        <span class="hero-role"><span class="prefix">I am a</span><span class="type-target" id="typeTarget"></span><span class="caret" aria-hidden="true"></span></span>
+        <h1>I build <span class="accent">commerce &amp; business systems</span> Pakistani brands run on.</h1>
+        <p class="lede">Focused on storefronts, ERP/CRM tooling, and WhatsApp-first checkout flows — shipped fast, built to be maintained by a real team, not just a demo.</p>
+        <div class="hero-actions">
+          <a href="#work" class="btn btn-primary">View recent work →</a>
+          <a href="https://wa.me/923000000000" target="_blank" rel="noopener" class="btn btn-whatsapp">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2c-5.52 0-10 4.48-10 10 0 1.77.46 3.45 1.27 4.9L2 22l5.25-1.38A9.94 9.94 0 0 0 12.04 22c5.52 0 10-4.48 10-10s-4.48-10-10-10Zm0 18.2c-1.62 0-3.14-.43-4.45-1.19l-.32-.19-3.11.82.83-3.03-.2-.31A8.18 8.18 0 0 1 3.8 12c0-4.55 3.7-8.24 8.24-8.24 4.55 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24Zm4.52-6.16c-.25-.12-1.47-.72-1.7-.81-.23-.08-.4-.12-.56.13-.17.25-.65.81-.79.97-.15.17-.29.19-.54.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.22-1.45-1.37-1.7-.14-.24-.02-.38.11-.5.11-.11.25-.29.37-.44.12-.15.16-.25.24-.42.08-.17.04-.31-.02-.44-.06-.12-.56-1.36-.77-1.86-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.44.06-.67.31-.23.25-.87.85-.87 2.08 0 1.23.89 2.42 1.02 2.59.12.17 1.75 2.67 4.25 3.74.59.26 1.06.41 1.42.52.6.19 1.14.16 1.57.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.11-.23-.17-.48-.29Z"/></svg>
+            WhatsApp me
+          </a>
+          <a href="resume.pdf" target="_blank" rel="noopener" class="btn btn-ghost">↓ Resume</a>
+          <a href="#contact" class="btn btn-ghost">Get in touch</a>
+        </div>
+      </div>
+ 
+      <div class="panel reveal" role="img" aria-label="Illustrative system status panel">
+        <div class="panel-head">
+          <span class="panel-title">SYSTEM · LIVE</span>
+          <div class="dots"><span></span><span></span><span></span></div>
+        </div>
+        <div class="panel-row"><span class="k">Orders today</span><span class="v" id="ordersCounter">0</span></div>
+        <div class="panel-row"><span class="k">WhatsApp checkout</span><span class="v status-live"><span class="d"></span>Connected</span></div>
+        <div class="panel-row"><span class="k">Inventory sync</span><span class="v" style="color:var(--signal);">✓ Up to date</span></div>
+        <div class="panel-row"><span class="k">Avg. response time</span><span class="v">180ms</span></div>
+        <div class="panel-foot"><span>node · v20</span><span>region: PK</span></div>
+      </div>
+    </div>
+  </section>
+ 
+  <div class="hero-divider">
+    <svg viewBox="0 0 1440 48" preserveAspectRatio="none">
+      <path d="M0,48 C360,0 1080,0 1440,48 L1440,0 L0,0 Z" fill="var(--paper)"></path>
+    </svg>
+  </div>
+ 
+  <div class="trust-strip">
+    <div class="wrap trust-inner">
+      <div class="trust-stat"><div class="num">12+</div><div class="lbl">Projects shipped</div></div>
+      <div class="trust-stat"><div class="num">3</div><div class="lbl">Years building</div></div>
+      <div class="trust-stat"><div class="num">8</div><div class="lbl">Businesses served</div></div>
+      <div class="trust-stat"><div class="num">100%</div><div class="lbl">COD/WhatsApp ready</div></div>
+    </div>
+  </div>
+ 
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <span>JavaScript</span><span>Node.js</span><span>React</span><span>MongoDB</span><span>Express</span><span>WhatsApp Business API</span><span>Twilio</span><span>PostgreSQL</span><span>Git</span>
+      <span>JavaScript</span><span>Node.js</span><span>React</span><span>MongoDB</span><span>Express</span><span>WhatsApp Business API</span><span>Twilio</span><span>PostgreSQL</span><span>Git</span>
+    </div>
+  </div>
+ 
+  <section id="about">
+    <div class="wrap about-grid">
+      <div class="reveal">
+        <span class="kicker">About</span>
+        <h2>Someone who ships, not just prototypes</h2>
+        <div class="about-text" style="margin-top:20px;">
+          <p>I'm Muneeb, a full-stack developer based in Pakistan. I spend most of my time building software for local brands — storefronts with WhatsApp ordering and Cash on Delivery, internal ERP/CRM tools, and the integrations that connect them.</p>
+          <p>I care about the unglamorous parts: correct WhatsApp number formatting, inventory that doesn't drift, forms that actually validate. The kind of detail that decides whether a system survives contact with a real business.</p>
+          <p>Outside of client work, I like exploring how AI can slot into everyday business operations — from call agents to lightweight internal copilots.</p>
+        </div>
+        <div class="pills">
+          <span class="pill">Node.js</span>
+          <span class="pill">React</span>
+          <span class="pill">WhatsApp Business API</span>
+          <span class="pill">MongoDB</span>
+          <span class="pill">Twilio</span>
+        </div>
+      </div>
+ 
+      <div class="reveal">
+        <span class="kicker">How I work</span>
+        <h2 style="margin-bottom:22px;">Three ways to describe me</h2>
+        <div class="skills-list">
+          <div class="skill-row">
+            <div class="top"><span class="name">Software Engineer</span><span class="pct">Foundations</span></div>
+            <p style="font-size:0.9rem;color:var(--muted);margin:0;">A BE in Software Engineering and 3 years of production code behind every system I ship.</p>
+          </div>
+          <div class="skill-row">
+            <div class="top"><span class="name">Problem Solver</span><span class="pct">Approach</span></div>
+            <p style="font-size:0.9rem;color:var(--muted);margin:0;">I start from the business problem — how orders, stock, and staff actually move — not the tech stack.</p>
+          </div>
+          <div class="skill-row">
+            <div class="top"><span class="name">Full-Stack Developer</span><span class="pct">Delivery</span></div>
+            <p style="font-size:0.9rem;color:var(--muted);margin:0;">Comfortable end to end: database schema, API, UI, and the WhatsApp/CRM integrations that tie it together.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <section id="skills" style="background:var(--tint-slate);border-bottom:1px solid var(--border);">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">Skills</span>
+        <h2>What I work with daily</h2>
+        <p>A practical toolkit built for shipping full products — not just demos.</p>
+      </div>
+      <div class="skills-grid">
+ 
+        <div class="skill-cat reveal">
+          <div class="skill-cat-title">Frontend</div>
+          <div class="skill-item">
+            <div class="top"><span class="name">React / Next.js</span><span class="pct">90%</span></div>
+            <div class="mini-track"><div class="mini-fill" data-width="90"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="top"><span class="name">JavaScript / TypeScript</span><span class="pct">92%</span></div>
+            <div class="mini-track"><div class="mini-fill" data-width="92"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="top"><span class="name">HTML5 &amp; CSS3</span><span class="pct">95%</span></div>
+            <div class="mini-track"><div class="mini-fill" data-width="95"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="top"><span class="name">Tailwind CSS</span><span class="pct">88%</span></div>
+            <div class="mini-track"><div class="mini-fill" data-width="88"></div></div>
+          </div>
+        </div>
+ 
+        <div class="skill-cat reveal">
+          <div class="skill-cat-title">Backend</div>
+          <div class="skill-item">
+            <div class="top"><span class="name">Node.js / Express</span><span class="pct">90%</span></div>
+            <div class="mini-track"><div class="mini-fill" data-width="90"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="top"><span class="name">REST &amp; GraphQL APIs</span><span class="pct">85%</span></div>
+            <div class="mini-track"><div class="mini-fill" data-width="85"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="top"><span class="name">Auth &amp; Security</span><span class="pct">80%</span></div>
+            <div class="mini-track"><div class="mini-fill" data-width="80"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="top"><span class="name">Payments (Stripe)</span><span class="pct">82%</span></div>
+            <div class="mini-track"><div class="mini-fill" data-width="82"></div></div>
+          </div>
+        </div>
+ 
+        <div class="skill-cat reveal">
+          <div class="skill-cat-title">Database &amp; Cloud</div>
+          <div class="skill-item">
+            <div class="top"><span class="name">MongoDB</span><span class="pct">85%</span></div>
+            <div class="mini-track"><div class="mini-fill" data-width="85"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="top"><span class="name">PostgreSQL</span><span class="pct">80%</span></div>
+            <div class="mini-track"><div class="mini-fill" data-width="80"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="top"><span class="name">AWS / Docker</span><span class="pct">75%</span></div>
+            <div class="mini-track"><div class="mini-fill" data-width="75"></div></div>
+          </div>
+        </div>
+ 
+        <div class="skill-cat reveal">
+          <div class="skill-cat-title">Tools &amp; Practice</div>
+          <div class="skill-item">
+            <div class="top"><span class="name">Git / GitHub</span><span class="pct">95%</span></div>
+            <div class="mini-track"><div class="mini-fill" data-width="95"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="top"><span class="name">Testing (Jest)</span><span class="pct">78%</span></div>
+            <div class="mini-track"><div class="mini-fill" data-width="78"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="top"><span class="name">Agile / Scrum</span><span class="pct">85%</span></div>
+            <div class="mini-track"><div class="mini-fill" data-width="85"></div></div>
+          </div>
+        </div>
+ 
+      </div>
+    </div>
+  </section>
+ 
+  <section id="experience" style="background:var(--tint-slate);border-bottom:1px solid var(--border);">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">Experience</span>
+        <h2>Where I've worked</h2>
+        <p>Chronological, so this is one place a numbered/ordered layout actually earns its keep.</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item current reveal">
+          <div class="tl-dot"></div>
+          <span class="tl-period">2025 — Present</span>
+          <h4>Freelance Full-Stack Developer</h4>
+          <div class="org">Self-employed · Pakistan</div>
+          <p class="desc">Building ERP/CRM systems and e-commerce storefronts for Pakistani consumer brands, with a focus on WhatsApp ordering and Cash on Delivery flows.</p>
+        </div>
+        <div class="tl-item reveal">
+          <div class="tl-dot"></div>
+          <span class="tl-period">2023 — 2025</span>
+          <h4>Full-Stack Developer</h4>
+          <div class="org">Company name here</div>
+          <p class="desc">Shipped customer-facing storefronts and internal tools; owned integrations between the storefront, inventory, and messaging systems.</p>
+        </div>
+        <div class="tl-item reveal">
+          <div class="tl-dot"></div>
+          <span class="tl-period">2022 — 2023</span>
+          <h4>Junior Web Developer</h4>
+          <div class="org">Company name here</div>
+          <p class="desc">Started out building landing pages and small business sites, then moved into more complete web applications.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <section id="featured">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">Flagship project</span>
+        <h2>A closer look at one build</h2>
+        <p>The project I'd point to first if you want to see how I think through a real business problem.</p>
+      </div>
+      <div class="spotlight-grid">
+        <div class="spotlight-visual reveal">
+          <span>Hunza Candle<br>ERP · CRM · HR</span>
+        </div>
+        <div class="spotlight-text reveal">
+          <span class="spotlight-eyebrow">Case study</span>
+          <h3>Hunza Candle — Business Management System</h3>
+          <p>A Pakistani home-fragrance brand needed one place to run orders, customers, inventory, and staff — instead of juggling spreadsheets and WhatsApp chats separately.</p>
+          <p>I built a single-app system with role-based access: admins see the full pipeline, employees get a focused self-service view. Inventory alerts fire before stock actually runs out, and every customer touchpoint — from lead to WhatsApp order — lives in one record.</p>
+          <div class="spotlight-tags">
+            <span>Order pipeline</span>
+            <span>WhatsApp integration</span>
+            <span>Inventory alerts</span>
+            <span>HR self-service</span>
+          </div>
+          <div class="hero-actions" style="margin-top:4px;">
+            <a href="#" target="_blank" rel="noopener" class="btn btn-primary">View case study →</a>
+            <a href="#contact" class="btn btn-ghost">Discuss a similar project</a>
+          </div>
+          <div class="spotlight-stats">
+            <div><div class="num">4</div><div class="lbl">Modules shipped</div></div>
+            <div><div class="num">2</div><div class="lbl">User roles</div></div>
+            <div><div class="num">1</div><div class="lbl">Single codebase</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <div class="hero-divider" style="transform:scaleY(-1);background:var(--ink);">
+    <svg viewBox="0 0 1440 48" preserveAspectRatio="none">
+      <path d="M0,48 C360,0 1080,0 1440,48 L1440,0 L0,0 Z" fill="var(--tint-teal)"></path>
+    </svg>
+  </div>
+ 
+  <section id="work" style="background:var(--tint-teal);border-top:none;border-bottom:1px solid var(--border);">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">Selected work</span>
+        <h2>Recent projects</h2>
+        <p>A mix of storefronts and internal business tools — replace these with your own case studies, screenshots, and links.</p>
+      </div>
+      <div class="project-grid">
+ 
+        <article class="project-card">
+          <div class="project-thumb"><span>Hunza Candle</span></div>
+          <div class="project-body">
+            <div class="project-top"><h3 style="margin:0;">ERP / CRM / HR System</h3><span class="project-tag">Business system</span></div>
+            <p class="desc">A single-app system for a home fragrance brand: customer directory, lead pipeline, WhatsApp integration, inventory with reorder alerts, and an HR module.</p>
+            <div class="project-tech"><span>JavaScript</span><span>Node.js</span><span>WhatsApp API</span></div>
+            <div class="project-links"><a href="#" target="_blank" rel="noopener">Live demo</a><a href="#" target="_blank" rel="noopener">Source</a></div>
+          </div>
+        </article>
+ 
+        <article class="project-card">
+          <div class="project-thumb"><span>Fragrance Co.</span></div>
+          <div class="project-body">
+            <div class="project-top"><h3 style="margin:0;">Fragrance Storefront</h3><span class="project-tag">E-commerce</span></div>
+            <p class="desc">Perfume/diffuser storefront with a Shopify-style checkout overlay, bundle discounts, structured WhatsApp order messages, and Cash on Delivery.</p>
+            <div class="project-tech"><span>HTML/CSS/JS</span><span>localStorage</span><span>COD flow</span></div>
+            <div class="project-links"><a href="#" target="_blank" rel="noopener">Live demo</a><a href="#" target="_blank" rel="noopener">Source</a></div>
+          </div>
+        </article>
+ 
+        <article class="project-card">
+          <div class="project-thumb"><span>Mano</span></div>
+          <div class="project-body">
+            <div class="project-top"><h3 style="margin:0;">Mano Beaded Bracelets</h3><span class="project-tag">E-commerce</span></div>
+            <p class="desc">Mobile-first storefront with animated loaders, cart persistence, and WhatsApp ordering built for a small accessories brand.</p>
+            <div class="project-tech"><span>JavaScript</span><span>Responsive UI</span></div>
+            <div class="project-links"><a href="#" target="_blank" rel="noopener">Live demo</a><a href="#" target="_blank" rel="noopener">Source</a></div>
+          </div>
+        </article>
+ 
+        <article class="project-card">
+          <div class="project-thumb"><span>Call Agent</span></div>
+          <div class="project-body">
+            <div class="project-top"><h3 style="margin:0;">AI Outbound Call Agent</h3><span class="project-tag">AI / Automation</span></div>
+            <p class="desc">Deployable Node.js sales call agent using Twilio Voice, with compliance safeguards — calling-hours enforcement, do-not-call lists, and AI disclosure.</p>
+            <div class="project-tech"><span>Node.js</span><span>Twilio</span><span>Claude API</span></div>
+            <div class="project-links"><a href="#" target="_blank" rel="noopener">Live demo</a><a href="#" target="_blank" rel="noopener">Source</a></div>
+          </div>
+        </article>
+ 
+      </div>
+    </div>
+  </section>
+ 
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">Services</span>
+        <h2>What I can build for you</h2>
+        <p>Focused on the systems Pakistani brands need to sell online and run operations day to day.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card reveal">
+          <div class="service-icon">🛒</div>
+          <h4>E-commerce storefronts</h4>
+          <p>Fast, mobile-first storefronts built around how customers actually order here.</p>
+          <ul class="service-list">
+            <li>WhatsApp &amp; COD checkout</li>
+            <li>Cart persistence &amp; discounts</li>
+            <li>Mobile-first, PKR pricing</li>
+          </ul>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon">🧩</div>
+          <h4>ERP / CRM / HR systems</h4>
+          <p>Internal tools that keep leads, orders, inventory, and staff in one place.</p>
+          <ul class="service-list">
+            <li>Customer &amp; lead tracking</li>
+            <li>Inventory with reorder alerts</li>
+            <li>Manager &amp; employee views</li>
+          </ul>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon">🤖</div>
+          <h4>Automation &amp; AI integrations</h4>
+          <p>Where AI can remove repetitive work without losing the human touch.</p>
+          <ul class="service-list">
+            <li>Outbound call &amp; chat agents</li>
+            <li>WhatsApp Business API</li>
+            <li>Internal copilots</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <section id="testimonials" style="background:var(--tint-rose);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">Testimonials</span>
+        <h2>What clients say</h2>
+        <p>Replace with real quotes once you have a few — even two or three carry a lot of weight.</p>
+      </div>
+      <div class="testi-track">
+        <div class="testi-card reveal">
+          <p class="testi-quote">Delivered exactly what we needed for our WhatsApp ordering flow, and was upfront whenever something would take longer than expected.</p>
+          <div class="testi-person">
+            <div class="testi-avatar">SA</div>
+            <div><div class="testi-name">Client name</div><div class="testi-role">Founder, Brand name</div></div>
+          </div>
+        </div>
+        <div class="testi-card reveal">
+          <p class="testi-quote">Our team could actually use the ERP system without him in the room — that handoff mattered more than any feature.</p>
+          <div class="testi-person">
+            <div class="testi-avatar">HR</div>
+            <div><div class="testi-name">Client name</div><div class="testi-role">Operations Lead, Brand name</div></div>
+          </div>
+        </div>
+        <div class="testi-card reveal">
+          <p class="testi-quote">Fast to ship, and the small details — like number formatting — were handled without us having to ask twice.</p>
+          <div class="testi-person">
+            <div class="testi-avatar">MK</div>
+            <div><div class="testi-name">Client name</div><div class="testi-role">Founder, Brand name</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <section id="certs" style="background:var(--tint-slate);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">Certifications &amp; education</span>
+        <h2>Credentials</h2>
+      </div>
+ 
+      <div class="edu-cert-grid">
+        <div class="reveal">
+          <h4 class="subhead">Education</h4>
+          <div class="timeline edu-timeline">
+            <div class="tl-item reveal">
+              <div class="tl-dot"></div>
+              <span class="tl-period">Mehran University of Engineering &amp; Technology, Jamshoro</span>
+              <h4>BE Software Engineering</h4>
+              <div class="org">Jamshoro, Sindh</div>
+            </div>
+            <div class="tl-item reveal">
+              <div class="tl-dot"></div>
+              <span class="tl-period">Intermediate</span>
+              <h4>Army Public School (APS)</h4>
+              <div class="org">Pre-Engineering</div>
+            </div>
+            <div class="tl-item reveal">
+              <div class="tl-dot"></div>
+              <span class="tl-period">Matriculation</span>
+              <h4>Army Public School (APS)</h4>
+              <div class="org">Science</div>
+            </div>
+          </div>
+        </div>
+ 
+        <div class="reveal">
+          <h4 class="subhead">Certifications</h4>
+          <div class="cert-grid cert-grid-2">
+            <div class="cert-card reveal">
+              <div class="cert-badge">🤖</div>
+              <h5>Google AI Essentials</h5>
+              <div class="issuer">Google</div>
+            </div>
+            <div class="cert-card reveal">
+              <div class="cert-badge">💻</div>
+              <h5>HTML, CSS &amp; JavaScript</h5>
+              <div class="issuer">Cisco Networking Academy</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <section id="resume">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">Resume</span>
+        <h2>The short version, on paper</h2>
+        <p>Everything above, condensed into one PDF you can keep, print, or forward to your team.</p>
+      </div>
+      <div class="resume-card reveal">
+        <div>
+          <h3>Muneeb — Full-Stack Developer</h3>
+          <p>3 years building storefronts, ERP/CRM systems, and WhatsApp-first checkout flows for Pakistani brands. BE Software Engineering, Mehran University of Engineering &amp; Technology.</p>
+          <ul class="resume-highlights">
+            <li>12+ projects shipped across e-commerce and internal tooling</li>
+            <li>Core stack: JavaScript, Node.js, React, MongoDB, PostgreSQL</li>
+            <li>Specialty: WhatsApp Business API &amp; Cash-on-Delivery checkout flows</li>
+            <li>Certified: Google AI Essentials, Cisco HTML/CSS/JavaScript</li>
+          </ul>
+        </div>
+        <div class="resume-file">
+          <div class="file-icon">📄</div>
+          <div class="file-name">Muneeb-Resume.pdf</div>
+          <a href="resume.pdf" target="_blank" rel="noopener" class="btn btn-primary" style="width:100%;justify-content:center;">↓ Download Resume</a>
+          <p style="font-size:0.76rem;color:rgba(255,255,255,0.35);margin-top:14px;margin-bottom:0;">Replace resume.pdf next to this file with your real PDF.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <section id="faq" style="background:var(--tint-sand);">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">FAQ</span>
+        <h2>Common questions</h2>
+        <p>What clients usually ask before starting a project.</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">
+            How long does a typical storefront take to build?
+            <span class="icon">+</span>
+          </button>
+          <div class="faq-a"><p>A single-brand storefront with WhatsApp/COD checkout usually takes 1–3 weeks depending on catalog size and how much customization you need.</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">
+            Do you work with businesses outside Pakistan?
+            <span class="icon">+</span>
+          </button>
+          <div class="faq-a"><p>Yes — most of my work so far has focused on Pakistani brands and payment patterns (COD, WhatsApp), but the same systems adapt well to other markets.</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">
+            Can you maintain or hand off the project after launch?
+            <span class="icon">+</span>
+          </button>
+          <div class="faq-a"><p>Both — I can stay on for ongoing support, or hand off with clear documentation so your own team can run it independently.</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">
+            What do you need from me to get started?
+            <span class="icon">+</span>
+          </button>
+          <div class="faq-a"><p>A short call or WhatsApp chat to understand your workflow, product catalog, and how customers currently order — from there I'll scope timeline and cost.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <section id="contact">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">Contact</span>
+        <h2>Have a project in mind?</h2>
+        <p>Tell me a bit about what you're building — I usually reply within a day.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card reveal">
+          <div class="contact-row"><span class="k">Email</span><a class="v" href="mailto:muneeb@example.com">muneeb@example.com</a></div>
+          <div class="contact-row">
+            <span class="k">WhatsApp</span>
+            <a class="v" href="https://wa.me/923000000000" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:8px;">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="#25D366" aria-hidden="true"><path d="M12.04 2c-5.52 0-10 4.48-10 10 0 1.77.46 3.45 1.27 4.9L2 22l5.25-1.38A9.94 9.94 0 0 0 12.04 22c5.52 0 10-4.48 10-10s-4.48-10-10-10Z"/></svg>
+              +92 300 0000000
+            </a>
+          </div>
+          <div class="contact-row"><span class="k">GitHub</span><a class="v" href="#" target="_blank" rel="noopener">github.com/muneeb</a></div>
+          <div class="contact-row"><span class="k">LinkedIn</span><a class="v" href="#" target="_blank" rel="noopener">linkedin.com/in/yourname</a></div>
+          <div class="contact-row"><span class="k">Typical reply time</span><span class="v" style="color:#6FE3C0;">Within a few hours</span></div>
+        </div>
+ 
+        <form class="reach reveal" id="contactForm">
+          <label for="name">Name</label>
+          <input type="text" id="name" placeholder="Your name" required>
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="you@company.com" required>
+          <label for="message">Project details</label>
+          <textarea id="message" rows="4" placeholder="What are you building?" required></textarea>
+          <button type="submit">Send message</button>
+          <p class="form-note" id="formNote">This opens your email client with the message pre-filled — connect a real form endpoint when you're ready.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+ 
+<a href="https://wa.me/923000000000" target="_blank" rel="noopener" class="wa-float" aria-label="Chat on WhatsApp">
+  <span class="wa-tooltip">Chat on WhatsApp</span>
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2c-5.52 0-10 4.48-10 10 0 1.77.46 3.45 1.27 4.9L2 22l5.25-1.38A9.94 9.94 0 0 0 12.04 22c5.52 0 10-4.48 10-10s-4.48-10-10-10Zm0 18.2c-1.62 0-3.14-.43-4.45-1.19l-.32-.19-3.11.82.83-3.03-.2-.31A8.18 8.18 0 0 1 3.8 12c0-4.55 3.7-8.24 8.24-8.24 4.55 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24Zm4.52-6.16c-.25-.12-1.47-.72-1.7-.81-.23-.08-.4-.12-.56.13-.17.25-.65.81-.79.97-.15.17-.29.19-.54.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.22-1.45-1.37-1.7-.14-.24-.02-.38.11-.5.11-.11.25-.29.37-.44.12-.15.16-.25.24-.42.08-.17.04-.31-.02-.44-.06-.12-.56-1.36-.77-1.86-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.44.06-.67.31-.23.25-.87.85-.87 2.08 0 1.23.89 2.42 1.02 2.59.12.17 1.75 2.67 4.25 3.74.59.26 1.06.41 1.42.52.6.19 1.14.16 1.57.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.11-.23-.17-.48-.29Z"/></svg>
+</a>
+ 
+<footer>
+  <div class="wrap">© <span id="year"></span> Muneeb. Built with HTML, CSS &amp; JavaScript.</div>
+</footer>
+ 
+<script src="script.js"></script>
+ 
+</body>
+</html>
